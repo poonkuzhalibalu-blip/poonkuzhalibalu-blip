@@ -1,16 +1,17 @@
-## Hi there 👋
+Hello, I'm an Electronics & Communication Engineering Student! 👋
+I'm passionate about exploring electronics, understanding how hardware works, and developing practical solutions through technology.
 
-<!--
-**poonkuzhalibalu-blip/poonkuzhalibalu-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+⚡ Technical Skills
+Languages: C, Embedded C, Java
+Electronics: Analog Electronics, Digital Electronics
+Microprocessors & Microcontrollers: 8086, 8051
+Tools: MATLAB, LTspice, Keil µVision, Arduino IDE, Cadence Virtuoso, Simulink
 
-Here are some ideas to get you started:
+🔍 Areas of Interest
+VLSI Design
+Semiconductor Technology
+Digital System Design
+Electronics and Circuit Design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning
+Exploring new concepts, strengthening my technical fundamentals, and working towards building practical projects.
